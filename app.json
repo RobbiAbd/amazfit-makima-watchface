@@ -1,0 +1,67 @@
+{
+  "configVersion": "v2",
+  "app": {
+    "appId": 27718,
+    "appName": "Makima",
+    "appType": "watchface",
+    "version": {
+      "code": 1,
+      "name": "1.0.0"
+    },
+    "icon": "icon.png",
+    "vender": "makima-dev",
+    "description": "Makima (Control Devil) watchface"
+  },
+  "permissions": [
+    "data:user.hd.sleep"
+  ],
+  "runtime": {
+    "apiVersion": {
+      "compatible": "2.0.0",
+      "target": "2.0.0",
+      "minVersion": "4.2.0"
+    }
+  },
+  "targets": {
+    "466x466-amazfit-active-3-premium": {
+      "module": {
+        "watchface": {
+          "path": "watchface/index",
+          "main": 1,
+          "editable": 0,
+          "lockscreen": 0,
+          "hightCost": 0
+        }
+      },
+      "platforms": [
+        {
+          "name": "Cologne",
+          "deviceSource": 10944768,
+          "chip": "ZPS"
+        },
+        {
+          "name": "CologneWN",
+          "deviceSource": 10944769,
+          "chip": "ZPS"
+        },
+        {
+          "name": "CologneW",
+          "deviceSource": 10944771,
+          "chip": "ZPS"
+        },
+        {
+          "name": "CologneSW",
+          "deviceSource": 10948867,
+          "chip": "ZPS"
+        }
+      ],
+      "designWidth": 466
+    }
+  },
+  "i18n": {
+    "en-US": {
+      "appName": "Makima"
+    }
+  },
+  "defaultLanguage": "en-US"
+}
